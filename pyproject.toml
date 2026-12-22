@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "voiceassistant"
-version = "0.1.0"
+version = "0.1.1"
 description = "Customizable PC voice assistant: wake word, Vosk + GigaAM + Silero, LLM with tools, PySide6 chat"
 readme = "README.md"
 requires-python = ">=3.10"

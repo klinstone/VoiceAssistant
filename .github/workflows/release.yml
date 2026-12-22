@@ -57,7 +57,7 @@ jobs:
           } else {
             $iscc = $iscc.Source
           }
-          $ver = if ($env:GITHUB_REF_NAME -match '^v(.+)$') { $matches[1] } else { "0.1.0" }
+          $ver = if ($env:GITHUB_REF_NAME -match '^v(.+)$') { $matches[1] } else { "0.1.1" }
           & $iscc "/DMyAppVersion=$ver" dev/installer.iss
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
